@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="使用 CSS 原生變數管理品牌色彩的標題、內文與按鈕範例。">
+  <title>CSS Variables 品牌色彩範例</title>
+  <style>
+    :root {
+      --brand-primary: #b559;
+      --text-dark: #111827;
+      --bg-soft: #f9fafb;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding: 24px;
+      color: var(--text-dark);
+      background-color: var(--bg-soft);
+      font-family: "Microsoft JhengHei", "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+
+    .brand-card {
+      width: min(100%, 680px);
+      padding: clamp(24px, 6vw, 48px);
+      border: 1px solid var(--brand-primary);
+      border-top: 6px solid var(--brand-primary);
+      border-radius: 18px;
+      background-color: var(--bg-soft);
+    }
+
+    .brand-card__eyebrow {
+      margin: 0 0 10px;
+      color: var(--brand-primary);
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .brand-card__title {
+      margin: 0 0 14px;
+      color: var(--text-dark);
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      line-height: 1.2;
+    }
+
+    .brand-card__content {
+      margin: 0 0 26px;
+      color: var(--text-dark);
+      font-size: 1.05rem;
+    }
+
+    .brand-card__button {
+      min-height: 48px;
+      padding: 11px 22px;
+      border: 1px solid var(--brand-primary);
+      border-radius: 10px;
+      color: var(--bg-soft);
+      background-color: var(--brand-primary);
+      cursor: pointer;
+      font: inherit;
+      font-weight: 800;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+
+    .brand-card__button:hover {
+      opacity: 0.88;
+      transform: translateY(-2px);
+    }
+
+    .brand-card__button:focus-visible {
+      outline: 3px solid var(--brand-primary);
+      outline-offset: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="brand-card">
+    <p class="brand-card__eyebrow">CSS VARIABLES</p>
+    <h1 class="brand-card__title">讓品牌色彩管理更簡單</h1>
+    <p class="brand-card__content">這是一個包含標題、內文與按鈕的內容區塊。所有色彩都透過 CSS 原生變數統一管理，只要修改 :root 中的變數，就能快速套用新的品牌色系。</p>
+    <button class="brand-card__button" type="button">了解更多</button>
+  </main>
+</body>
+</html>

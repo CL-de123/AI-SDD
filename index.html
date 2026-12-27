@@ -638,6 +638,545 @@
       color: var(--muted);
     }
 
+    .hover-examples {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .hover-example {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(19, 25, 66, 0.84), rgba(12, 17, 48, 0.78));
+    }
+
+    .hover-example h3 {
+      margin: 0;
+      padding: 16px 18px 10px;
+      font-size: 1.05rem;
+    }
+
+    .hover-states {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      padding: 0 14px 16px;
+    }
+
+    .hover-state {
+      min-width: 0;
+      display: grid;
+      justify-items: center;
+      gap: 8px;
+    }
+
+    .hover-state-label {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 750;
+    }
+
+    .hover-target {
+      width: 100%;
+      min-height: 48px;
+      display: grid;
+      place-items: center;
+      padding: 8px;
+      border: 1px solid rgba(174, 193, 255, 0.24);
+      border-radius: 11px;
+      color: var(--white);
+      background: rgba(7, 10, 32, 0.72);
+      cursor: pointer;
+      font-weight: 800;
+      text-align: center;
+      transition: transform 180ms ease, color 180ms ease, background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+    }
+
+    .hover-target:focus-visible,
+    .hover-target:active {
+      z-index: 1;
+    }
+
+    .lift-target {
+      background: #466ce8;
+    }
+
+    .lift-target:focus-visible,
+    .lift-target:active {
+      transform: translateY(-5px);
+    }
+
+    .scale-target {
+      background: #27834d;
+    }
+
+    .scale-target:focus-visible,
+    .scale-target:active {
+      transform: scale(1.05);
+    }
+
+    .color-target:focus-visible,
+    .color-target:active {
+      border-color: #a99aff;
+      color: #fff;
+      background: #7658e8;
+    }
+
+    .shadow-target:focus-visible,
+    .shadow-target:active {
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+    }
+
+    .border-target:focus-visible,
+    .border-target:active {
+      border: 2px solid #a99aff;
+      color: #c7baff;
+    }
+
+    .underline-target {
+      border-color: transparent;
+      color: #c7baff;
+      background: transparent;
+    }
+
+    .underline-target:focus-visible,
+    .underline-target:active {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .landscape-target {
+      position: relative;
+      min-height: 76px;
+      overflow: hidden;
+      border: 0;
+      background:
+        radial-gradient(ellipse at 72% 28%, rgba(255, 255, 255, 0.9) 0 2%, transparent 3%),
+        linear-gradient(165deg, transparent 49%, #344f80 50% 60%, transparent 61%),
+        linear-gradient(200deg, transparent 48%, #172c52 49% 65%, transparent 66%),
+        linear-gradient(180deg, #6da6e8 0%, #c6dbf5 62%, #31547b 63%, #101d39 100%);
+    }
+
+    .landscape-target:focus-visible,
+    .landscape-target:active {
+      opacity: 0.72;
+    }
+
+    .star-target {
+      border-color: transparent;
+      color: #aeb6c9;
+      background: transparent;
+      font-size: 2.5rem;
+      line-height: 1;
+    }
+
+    .star-target:focus-visible,
+    .star-target:active {
+      color: #ffc247;
+      transform: rotate(20deg) scale(1.12);
+    }
+
+    .hover-code {
+      min-height: 92px;
+      margin: 0;
+      padding: 14px 16px;
+      overflow-x: auto;
+      color: #dceaff;
+      background: rgba(4, 8, 22, 0.88);
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .hover-code code {
+      color: inherit;
+    }
+
+    .radius-example {
+      margin-top: 18px;
+      padding: 22px;
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(19, 25, 66, 0.84), rgba(12, 17, 48, 0.78));
+    }
+
+    .radius-example-header {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 22px;
+    }
+
+    .radius-example h3 {
+      display: inline-block;
+      margin: 0 0 12px;
+      padding: 5px 14px;
+      border-radius: 8px;
+      color: white;
+      background: linear-gradient(110deg, #466ce8, #7658e8);
+      font-size: 1.25rem;
+    }
+
+    .radius-example p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .radius-code {
+      min-height: 116px;
+      position: relative;
+      padding-top: 36px;
+      border-radius: 12px;
+    }
+
+    .radius-code-label {
+      position: absolute;
+      top: 0;
+      left: 0;
+      padding: 3px 14px;
+      border-radius: 10px 0 10px 0;
+      color: white;
+      background: #5142c8;
+      font-family: "Microsoft JhengHei", "Segoe UI", sans-serif;
+      font-weight: 800;
+    }
+
+    .radius-demo h4 {
+      margin: 0 0 16px;
+      color: #c7baff;
+      font-size: 1rem;
+    }
+
+    .radius-values {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .radius-value {
+      min-width: 0;
+      display: grid;
+      justify-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    .radius-shape {
+      width: min(100%, 76px);
+      aspect-ratio: 1;
+      background: linear-gradient(145deg, #6555df, #5142c8);
+    }
+
+    .radius-0 { border-radius: 0; }
+    .radius-4 { border-radius: 4px; }
+    .radius-8 { border-radius: 8px; }
+    .radius-12 { border-radius: 12px; }
+    .radius-20 { border-radius: 20px; }
+    .radius-round { border-radius: 50%; }
+
+    .overflow-overview {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 24px;
+      align-items: center;
+    }
+
+    .overflow-intro h3 {
+      display: inline-block;
+      margin: 0 0 14px;
+      padding: 6px 16px;
+      border-radius: 9px;
+      color: white;
+      background: linear-gradient(110deg, #466ce8, #7658e8);
+      font-size: 1.3rem;
+    }
+
+    .overflow-intro p {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+
+    .overflow-values {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .overflow-value {
+      min-width: 0;
+      padding: 16px;
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      background: rgba(13, 18, 50, 0.62);
+    }
+
+    .overflow-value h3 {
+      margin: 0 0 5px;
+      font-size: 1rem;
+    }
+
+    .overflow-value p {
+      min-height: 3.2em;
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .overflow-stage {
+      width: calc(100% - 20px);
+      height: 82px;
+      margin-left: 20px;
+      overflow: visible;
+      border: 1px dashed rgba(199, 186, 255, 0.72);
+      border-radius: 10px;
+    }
+
+    .overflow-stage.is-hidden {
+      overflow: hidden;
+    }
+
+    .overflow-stage.is-auto {
+      overflow: auto;
+    }
+
+    .overflow-block {
+      width: 250px;
+      height: 70px;
+      margin: 5px 0 0 18px;
+      border-radius: 5px;
+      background: #e981a8;
+    }
+
+    .overflow-real-examples {
+      margin-top: 30px;
+    }
+
+    .overflow-real-examples > h3 {
+      margin: 0 0 14px;
+      color: #c7baff;
+      font-size: 1.2rem;
+    }
+
+    .overflow-use-cases {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .overflow-use-case {
+      min-width: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      align-items: center;
+      gap: 16px;
+      padding: 18px;
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      background: rgba(13, 18, 50, 0.62);
+    }
+
+    .overflow-use-case h4 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .overflow-use-case p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .overflow-picture-window {
+      height: 120px;
+      overflow: visible;
+      border-radius: 10px;
+      background: #18263e;
+    }
+
+    .overflow-picture {
+      width: 140%;
+      height: 150px;
+      background:
+        linear-gradient(145deg, transparent 0 42%, #253e59 43% 65%, transparent 66%),
+        linear-gradient(35deg, transparent 0 38%, #17404a 39% 70%, transparent 71%),
+        linear-gradient(180deg, #80b8e8 0%, #d8e8f3 55%, #486b7d 56%, #173442 100%);
+    }
+
+    .overflow-scroll-copy {
+      max-height: 120px;
+      overflow: auto;
+      padding: 12px;
+      border: 1px solid var(--glass-border);
+      border-radius: 10px;
+      color: var(--muted);
+      background: rgba(7, 10, 32, 0.56);
+      font-size: 0.88rem;
+    }
+
+    .overflow-scroll-copy p {
+      margin: 0;
+    }
+
+    .hover-extra-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .hover-extra-card {
+      min-width: 0;
+      padding: 20px;
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(19, 25, 66, 0.84), rgba(12, 17, 48, 0.78));
+    }
+
+    .hover-extra-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.12rem;
+    }
+
+    .hover-extra-card > p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .combo-preview {
+      min-height: 250px;
+      display: grid;
+      place-items: center;
+      padding: 16px 0;
+    }
+
+    .combo-card {
+      width: min(100%, 300px);
+      min-height: 200px;
+      padding: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      color: white;
+      background: linear-gradient(135deg, #5142c8, #8a56dc);
+      cursor: pointer;
+      text-align: left;
+      transition: transform 300ms ease, box-shadow 300ms ease;
+    }
+
+    .combo-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+      border-radius: 12px;
+      color: #6552d4;
+      background: white;
+      font-size: 1.25rem;
+    }
+
+    .combo-card strong,
+    .combo-card span:last-child {
+      display: block;
+    }
+
+    .combo-card strong {
+      margin-bottom: 6px;
+      font-size: 1.1rem;
+    }
+
+    .combo-card span:last-child {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.9rem;
+    }
+
+    .combo-card:focus-visible,
+    .combo-card:active {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .transition-preview {
+      min-height: 170px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 12px;
+      padding: 16px 0;
+      text-align: center;
+    }
+
+    .transition-state {
+      display: grid;
+      justify-items: center;
+      gap: 18px;
+      font-weight: 800;
+    }
+
+    .transition-hint {
+      color: #c7baff;
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+
+    .transition-demo-button {
+      width: 100%;
+      min-height: 54px;
+      border: 0;
+      border-radius: 12px;
+      color: white;
+      background: #5142c8;
+      cursor: pointer;
+      font-weight: 800;
+      transition: transform 300ms ease, background 300ms ease, box-shadow 300ms ease;
+    }
+
+    .transition-demo-button:focus-visible,
+    .transition-demo-button:active {
+      transform: translateY(10px);
+      background: #6366f1;
+      box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+    }
+
+    @media (hover: hover) {
+      .lift-target:hover { transform: translateY(10px); }
+      .scale-target:hover { transform: scale(1.05); }
+      .color-target:hover {
+        border-color: #a99aff;
+        color: #fff;
+        background: #7658e8;
+      }
+      .shadow-target:hover { box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38); }
+      .border-target:hover {
+        border: 2px solid #a99aff;
+        color: #c7baff;
+      }
+      .underline-target:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      .landscape-target:hover { opacity: 0.72; }
+      .star-target:hover {
+        color: #ffc247;
+        transform: rotate(20deg) scale(1.12);
+      }
+      .combo-card:hover {
+        transform: translateY(-8px) scale(1.03);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+      }
+      .transition-demo-button:hover {
+        transform: translateY(10px);
+        background: #6366f1;
+        box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+      }
+    }
+
     .skill-card.extension {
       grid-column: 1 / -1;
       min-height: 150px;
@@ -1319,6 +1858,18 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
+      .hover-examples {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .overflow-overview {
+        grid-template-columns: 1fr;
+      }
+
+      .overflow-use-cases {
+        grid-template-columns: 1fr;
+      }
+
       .project-card:last-child {
         grid-column: 1 / -1;
       }
@@ -1422,7 +1973,26 @@
       }
 
       .skills-grid,
-      .projects-grid {
+      .projects-grid,
+      .hover-examples,
+      .hover-extra-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .radius-example-header {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .radius-values {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .overflow-values {
+        grid-template-columns: 1fr;
+      }
+
+      .overflow-use-case {
         grid-template-columns: 1fr;
       }
 
@@ -1515,6 +2085,8 @@
           <li><a class="nav-link is-active" href="#home">首頁</a></li>
           <li><a class="nav-link" href="#about">課程理念</a></li>
           <li><a class="nav-link" href="#skills">學習技能</a></li>
+          <li><a class="nav-link" href="#hover-effects">Hover 範例</a></li>
+          <li><a class="nav-link" href="#overflow-example">Overflow 範例</a></li>
           <li><a class="nav-link" href="#projects">實作作品</a></li>
           <li><a class="nav-link nav-cta" href="#contact">立即報名</a></li>
         </ul>
@@ -1576,6 +2148,7 @@
             <p>講師曾經從完全不懂程式的初學者出發，透過不斷摸索與實際練習，逐步掌握網頁開發。希望將自己的學習經驗分享給更多人，讓初學者也能跨出第一步。</p>
           </article>
         </div>
+
       </div>
     </section>
     <!-- SECTION:ABOUT-END -->
@@ -1653,6 +2226,256 @@
       </div>
     </section>
     <!-- SECTION:SKILLS-END -->
+
+    <!-- SECTION:HOVER-START -->
+    <section class="section" id="hover-effects" aria-labelledby="hover-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">CSS HOVER EFFECTS</p>
+          <h2 id="hover-title">讓互動多一點回饋</h2>
+          <p>移動滑鼠、使用鍵盤 Tab，或在觸控螢幕上按住範例，試試 10 種常見效果。</p>
+        </div>
+
+        <div class="hover-examples">
+          <article class="hover-example">
+            <h3>1. 上移效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target lift-target" type="button">按鈕</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target lift-target" type="button">按鈕</button></div>
+            </div>
+            <pre class="hover-code"><code>.lift-target:hover {
+  transform: translateY(-5px);
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>2. 放大效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target scale-target" type="button">按鈕</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target scale-target" type="button">按鈕</button></div>
+            </div>
+            <pre class="hover-code"><code>.scale-target:hover {
+  transform: scale(1.05);
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>3. 顏色變化</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target color-target" type="button">按鈕</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target color-target" type="button">按鈕</button></div>
+            </div>
+            <pre class="hover-code"><code>.color-target:hover {
+  background: #7658e8;
+  color: white;
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>4. 陰影效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target shadow-target" type="button">按鈕</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target shadow-target" type="button">按鈕</button></div>
+            </div>
+            <pre class="hover-code"><code>.shadow-target:hover {
+  box-shadow: 0 8px 22px
+    rgba(0, 0, 0, 0.38);
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>5. 邊框效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target border-target" type="button">按鈕</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target border-target" type="button">按鈕</button></div>
+            </div>
+            <pre class="hover-code"><code>.border-target:hover {
+  border: 2px solid #a99aff;
+  color: #c7baff;
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>6. 下劃線效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><a class="hover-target underline-target" href="#hover-effects">連結文字</a></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><a class="hover-target underline-target" href="#hover-effects">連結文字</a></div>
+            </div>
+            <pre class="hover-code"><code>.underline-target:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>7. 透明度變化</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target landscape-target" type="button" aria-label="山景圖片預設效果"></button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target landscape-target" type="button" aria-label="山景圖片透明效果"></button></div>
+            </div>
+            <pre class="hover-code"><code>.landscape-target:hover {
+  opacity: 0.72;
+}</code></pre>
+          </article>
+
+          <article class="hover-example">
+            <h3>8. 旋轉效果</h3>
+            <div class="hover-states">
+              <div class="hover-state"><span class="hover-state-label">預設</span><button class="hover-target star-target" type="button" aria-label="星星預設效果">★</button></div>
+              <div class="hover-state"><span class="hover-state-label">Hover</span><button class="hover-target star-target" type="button" aria-label="星星旋轉效果">★</button></div>
+            </div>
+            <pre class="hover-code"><code>.star-target:hover {
+  transform: rotate(20deg) scale(1.12);
+  color: #ffc247;
+}</code></pre>
+          </article>
+        </div>
+
+        <div class="hover-extra-grid">
+          <article class="hover-extra-card">
+            <h3>多個效果組合</h3>
+            <p>把位移、縮放和陰影組合起來，讓卡片互動更有層次。</p>
+            <div class="combo-preview">
+              <button class="combo-card" type="button">
+                <span class="combo-icon" aria-hidden="true">◆</span>
+                <strong>卡片標題</strong>
+                <span>這是一個卡片內容，滑鼠移上來會有多種效果組合！</span>
+              </button>
+            </div>
+            <pre class="hover-code"><code>.combo-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.combo-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}</code></pre>
+          </article>
+
+          <article class="hover-extra-card">
+            <h3>搭配 Transition 讓效果更順暢</h3>
+            <p>加入 transition，讓 Hover 效果產生平滑動畫，提升使用者體驗。</p>
+            <div class="transition-preview">
+              <div class="transition-state">
+                <span>預設</span>
+                <button class="transition-demo-button" type="button">按鈕</button>
+              </div>
+              <span class="transition-hint">移入 0.3s →<br>平滑動畫</span>
+              <div class="transition-state">
+                <span>Hover</span>
+                <button class="transition-demo-button" type="button">按鈕</button>
+              </div>
+            </div>
+            <pre class="hover-code"><code>.transition-demo-button {
+  transition: transform 0.3s ease,
+    background 0.3s ease, box-shadow 0.3s ease;
+}
+.transition-demo-button:hover {
+  transform: translateY(-5px);
+  background: #6366f1;
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+}</code></pre>
+          </article>
+        </div>
+
+        <article class="radius-example">
+          <div class="radius-example-header">
+            <div>
+              <h3>Border Radius</h3>
+              <p>圓角讓介面看起來更柔和、友善。調整 border-radius，就能改變方框的圓角大小。</p>
+            </div>
+            <pre class="hover-code radius-code"><span class="radius-code-label">CSS</span><code>.box {
+  border-radius: 10px;
+}</code></pre>
+          </div>
+          <div class="radius-demo">
+            <h4>圓角大小示意圖</h4>
+            <div class="radius-values">
+              <div class="radius-value"><span class="radius-shape radius-0" aria-hidden="true"></span><span>0px</span></div>
+              <div class="radius-value"><span class="radius-shape radius-4" aria-hidden="true"></span><span>4px</span></div>
+              <div class="radius-value"><span class="radius-shape radius-8" aria-hidden="true"></span><span>8px</span></div>
+              <div class="radius-value"><span class="radius-shape radius-12" aria-hidden="true"></span><span>12px</span></div>
+              <div class="radius-value"><span class="radius-shape radius-20" aria-hidden="true"></span><span>20px</span></div>
+              <div class="radius-value"><span class="radius-shape radius-round" aria-hidden="true"></span><span>50%（圓形）</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- SECTION:HOVER-END -->
+
+    <!-- SECTION:OVERFLOW-START -->
+    <section class="section" id="overflow-example" aria-labelledby="overflow-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">CSS OVERFLOW</p>
+          <h2 id="overflow-title">控制超出容器的內容</h2>
+          <p>當內容比容器更大時，可以選擇讓它顯示、隱藏，或提供捲動方式。</p>
+        </div>
+
+        <div class="overflow-overview">
+          <div class="overflow-intro">
+            <h3>Overflow</h3>
+            <p>控制內容超出容器時，是要顯示、隱藏，還是提供捲動。</p>
+            <pre class="hover-code"><code>.box-hidden {
+  overflow: hidden;
+}
+.box-auto {
+  overflow: auto;
+}</code></pre>
+          </div>
+
+          <div class="overflow-values">
+            <article class="overflow-value">
+              <h3>visible（預設值）</h3>
+              <p>超出容器的內容會顯示在外面。</p>
+              <div class="overflow-stage">
+                <div class="overflow-block" aria-hidden="true"></div>
+              </div>
+            </article>
+            <article class="overflow-value">
+              <h3>hidden</h3>
+              <p>超出容器的內容會被裁切隱藏。</p>
+              <div class="overflow-stage is-hidden">
+                <div class="overflow-block" aria-hidden="true"></div>
+              </div>
+            </article>
+            <article class="overflow-value">
+              <h3>auto</h3>
+              <p>內容超出時出現捲軸，讓使用者瀏覽。</p>
+              <div class="overflow-stage is-auto" tabindex="0" aria-label="可左右捲動的 Overflow 範例">
+                <div class="overflow-block" aria-hidden="true"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="overflow-real-examples">
+          <h3>實際應用範例</h3>
+          <div class="overflow-use-cases">
+            <article class="overflow-use-case">
+              <div class="overflow-picture-window" role="img" aria-label="使用 overflow hidden 裁切的山景示意圖">
+                <div class="overflow-picture" aria-hidden="true"></div>
+              </div>
+              <div>
+                <h4>overflow: hidden</h4>
+                <p>裁切超出範圍的圖片，常用於圖片縮圖或卡片封面。</p>
+              </div>
+            </article>
+
+            <article class="overflow-use-case">
+              <div>
+                <h4>overflow: auto</h4>
+                <p>內容太長時可以捲動查看全部內容。</p>
+              </div>
+              <div class="overflow-scroll-copy" tabindex="0" aria-label="可捲動的長文字範例">
+                <p>這是一段很長的內容，超過容器高度時會自動出現捲軸，讓使用者可以捲動瀏覽全部內容。這種方式適合聊天視窗、長文章區塊、表格容器或需要限制高度的說明區。容器會保留固定大小，超出範圍的文字仍然可以透過捲動完整閱讀，不會撐開整個頁面。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION:OVERFLOW-END -->
 
     <!-- SECTION:PROJECTS-START -->
     <section class="section" id="projects" aria-labelledby="projects-title">
